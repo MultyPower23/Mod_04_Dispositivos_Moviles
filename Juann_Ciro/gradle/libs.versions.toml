@@ -1,4 +1,4 @@
-# Catálogo de versiones: cada librería se declara una vez aquí y Gradle la usa como libs.nombre.
+    # Catálogo de versiones: cada librería se declara una vez aquí y Gradle la usa como libs.nombre.
 # versions guarda los números de versión; cambiar uno actualiza la librería en todo el proyecto.
 [versions]
 agp = "8.6.0"
@@ -6,7 +6,7 @@ junit = "4.13.2"
 junitVersion = "1.2.1"
 espressoCore = "3.6.1"
 appcompat = "1.7.0"
-lottie = "6.6.0"
+lottie = "6.6.9"
 material = "1.12.0"
 activity = "1.9.3"
 constraintlayout = "2.2.0"
