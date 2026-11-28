@@ -1,4 +1,4 @@
-<resources xmlns:tools="http://schemas.android.com/tools">
+<resources>
     <!-- Tema base de la app; hereda de Material 3 y DayNight cambia solo entre modo claro y oscuro. -->
     <!-- NoActionBar quita la barra superior que Android pone por defecto. -->
     <style name="Base.Theme.Juann_Ciro" parent="Theme.Material3.DayNight.NoActionBar">

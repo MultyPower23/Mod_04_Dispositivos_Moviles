@@ -4,13 +4,9 @@ import android.content.Intent;
 import android.os.Bundle;
 import android.view.View;
 import android.widget.Button;
-import android.widget.Toast;
 
 import androidx.activity.EdgeToEdge;
 import androidx.appcompat.app.AppCompatActivity;
-import androidx.core.graphics.Insets;
-import androidx.core.view.ViewCompat;
-import androidx.core.view.WindowInsetsCompat;
 
 // Una Activity representa una pantalla de la app.
 // AppCompatActivity agrega compatibilidad con versiones antiguas de Android.
@@ -19,6 +15,7 @@ public class MainActivity extends AppCompatActivity {
     Button btnWeb;
 
     Button btnIngresar;
+
     // onCreate es el primer método que Android llama al abrir la pantalla.
     // savedInstanceState trae el estado guardado si la pantalla se recrea (por ejemplo, al girar el celular).
     @Override

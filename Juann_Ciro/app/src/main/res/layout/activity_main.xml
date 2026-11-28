@@ -1,10 +1,8 @@
-<?xml version="1.0" encoding="utf-8"?>
-<!-- RelativeLayout ubica cada vista respecto al padre o a otra vista por su id. -->
+<?xml version="1.0" encoding="utf-8"?><!-- RelativeLayout ubica cada vista respecto al padre o a otra vista por su id. -->
 <!-- background pone una imagen de fondo que cubre toda la pantalla. -->
 <!-- xmlns declara los prefijos: android para atributos del sistema, app para los de librerías y tools para el editor. -->
 <!-- Los atributos tools, como tools:context, solo sirven para la vista previa y no llegan al celular. -->
-<RelativeLayout
-    xmlns:android="http://schemas.android.com/apk/res/android"
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
     xmlns:app="http://schemas.android.com/apk/res-auto"
     xmlns:tools="http://schemas.android.com/tools"
     android:id="@+id/main"
@@ -20,35 +18,33 @@
         android:id="@+id/ivLogo"
         android:layout_width="144dp"
         android:layout_height="60dp"
-        android:layout_marginTop="50dp"
         android:layout_centerHorizontal="true"
+        android:layout_marginTop="50dp"
         android:contentDescription="@string/sello_personal"
-        android:src="@drawable/sello_shairo"
-        />
+        android:src="@drawable/sello_shairo" />
 
     <!-- layout_below coloca el título debajo de la vista con id ivLogo. -->
     <TextView
         android:id="@+id/tvTitulo"
         android:layout_width="wrap_content"
         android:layout_height="wrap_content"
-        android:text="@string/titulo_login"
-        android:textSize="22sp"
-        android:textColor="@color/white"
-        android:textStyle="bold"
         android:layout_below="@+id/ivLogo"
         android:layout_centerHorizontal="true"
         android:layout_marginTop="60dp"
-        />
+        android:text="@string/titulo_login"
+        android:textColor="@color/white"
+        android:textSize="22sp"
+        android:textStyle="bold" />
 
     <!-- ScrollView permite desplazar el contenido si no cabe en la pantalla, por ejemplo con el teclado abierto. -->
     <!-- Solo admite un hijo directo, por eso el formulario va dentro de un RelativeLayout. -->
     <ScrollView
         android:layout_width="match_parent"
         android:layout_height="match_parent"
-        android:layout_marginStart="30dp"
-        android:layout_marginEnd="30dp"
         android:layout_below="@id/tvTitulo"
-        android:layout_marginTop="10dp">
+        android:layout_marginStart="30dp"
+        android:layout_marginTop="10dp"
+        android:layout_marginEnd="30dp">
 
         <!-- match_parent ocupa todo el ancho del padre y wrap_content solo lo que necesita el contenido. -->
         <RelativeLayout
@@ -70,9 +66,9 @@
                     android:id="@+id/etUsuario"
                     android:layout_width="match_parent"
                     android:layout_height="wrap_content"
-                    android:textColor="@color/white"
                     android:hint="@string/usuario"
-                    android:inputType="textEmailAddress"/>
+                    android:inputType="textEmailAddress"
+                    android:textColor="@color/white" />
 
             </com.google.android.material.textfield.TextInputLayout>
 
@@ -90,10 +86,9 @@
                     android:id="@+id/etClave"
                     android:layout_width="match_parent"
                     android:layout_height="wrap_content"
-                    android:textColor="@color/white"
                     android:hint="@string/clave"
                     android:inputType="textPassword"
-                    />
+                    android:textColor="@color/white" />
 
             </com.google.android.material.textfield.TextInputLayout>
 
@@ -103,12 +98,11 @@
                 android:layout_width="wrap_content"
                 android:layout_height="wrap_content"
                 android:layout_below="@id/Clave"
-                android:text="@string/olvidaste_contraseña"
-                android:textColor="@color/white"
-                android:textStyle="bold"
                 android:layout_alignParentEnd="true"
                 android:layout_marginTop="15dp"
-                />
+                android:text="@string/olvidaste_contraseña"
+                android:textColor="@color/white"
+                android:textStyle="bold" />
 
             <!-- backgroundTint cambia el color de fondo del botón sin perder su forma ni su efecto al tocarlo. -->
             <Button
@@ -117,9 +111,8 @@
                 android:layout_height="50dp"
                 android:layout_below="@+id/tvOlvidaste"
                 android:layout_marginTop="15dp"
-                android:text="@string/ingresar"
                 android:backgroundTint="@color/verde_esmeralda"
-                />
+                android:text="@string/ingresar" />
 
             <Button
                 android:id="@+id/btnWeb"
@@ -127,23 +120,21 @@
                 android:layout_height="50dp"
                 android:layout_below="@+id/btnIngresar"
                 android:layout_marginTop="10dp"
-                android:text="@string/web"
                 android:backgroundTint="@color/azul_cielo"
-                />
+                android:text="@string/web" />
 
             <!-- textStyle="bold" pone el texto en negrita. -->
             <TextView
                 android:id="@+id/tvRegistrate"
                 android:layout_width="wrap_content"
                 android:layout_height="wrap_content"
-                android:text="@string/no_cuenta"
                 android:layout_below="@+id/btnWeb"
-                android:layout_marginTop="30dp"
-                android:textColor="@color/white"
-                android:textStyle="bold"
-                android:textSize="25sp"
                 android:layout_centerHorizontal="true"
-                />
+                android:layout_marginTop="30dp"
+                android:text="@string/no_cuenta"
+                android:textColor="@color/white"
+                android:textSize="25sp"
+                android:textStyle="bold" />
 
         </RelativeLayout>
 

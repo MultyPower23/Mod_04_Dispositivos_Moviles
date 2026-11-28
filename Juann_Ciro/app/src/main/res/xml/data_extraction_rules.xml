@@ -1,5 +1,4 @@
-<?xml version="1.0" encoding="utf-8"?>
-<!-- Reglas de respaldo para Android 12 o superior; reemplazan a las de backup_rules en esas versiones. -->
+<?xml version="1.0" encoding="utf-8"?><!-- Reglas de respaldo para Android 12 o superior; reemplazan a las de backup_rules en esas versiones. -->
 <data-extraction-rules>
     <!-- cloud-backup controla lo que se copia a la nube; include y exclude eligen qué datos entran. -->
     <cloud-backup>

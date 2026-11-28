@@ -2,15 +2,13 @@
 package com.ciro.juann_ciro;
 
 // import trae clases de Android y de las librerías para poder usarlas por su nombre corto.
+
 import android.content.Intent;
 import android.os.Bundle;
 import android.os.Handler;
 
 import androidx.activity.EdgeToEdge;
 import androidx.appcompat.app.AppCompatActivity;
-import androidx.core.graphics.Insets;
-import androidx.core.view.ViewCompat;
-import androidx.core.view.WindowInsetsCompat;
 
 // Pantalla de carga (splash) que se muestra unos segundos y luego abre MainActivity.
 // extends AppCompatActivity hace que esta clase sea una pantalla y herede su comportamiento.

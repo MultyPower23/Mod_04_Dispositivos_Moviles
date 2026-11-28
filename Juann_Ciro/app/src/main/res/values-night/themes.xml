@@ -1,4 +1,4 @@
-<resources xmlns:tools="http://schemas.android.com/tools">
+<resources>
     <!-- values-night se aplica cuando el celular está en modo oscuro y reemplaza al tema de values. -->
     <style name="Base.Theme.Juann_Ciro" parent="Theme.Material3.DayNight.NoActionBar">
         <!-- Aquí se sobrescriben colores del modo oscuro. -->

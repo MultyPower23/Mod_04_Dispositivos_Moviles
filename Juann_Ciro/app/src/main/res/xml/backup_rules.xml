@@ -1,5 +1,4 @@
-<?xml version="1.0" encoding="utf-8"?>
-<!-- Reglas del respaldo automático en la nube para celulares con Android 11 o anterior. -->
+<?xml version="1.0" encoding="utf-8"?><!-- Reglas del respaldo automático en la nube para celulares con Android 11 o anterior. -->
 <!-- Por defecto se respaldan todos los datos de la app; include y exclude permiten elegir cuáles. -->
 <full-backup-content>
     <!-- sharedpref son los datos pequeños que guarda la app, como preferencias del usuario. -->
