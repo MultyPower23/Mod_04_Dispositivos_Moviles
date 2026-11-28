@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "205939053495",
+    "project_id": "mp-labs-dev",
+    "storage_bucket": "mp-labs-dev.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:205939053495:android:7141ebcb07e2bdae374e32",
+        "android_client_info": {
+          "package_name": "com.ciro.juann_ciro"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBn25Gq9KqW53kWIY2RWk7CT04LweEflhI"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
