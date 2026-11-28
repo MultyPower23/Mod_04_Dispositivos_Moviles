@@ -7,7 +7,10 @@ import android.widget.TextView;
 import android.widget.Toast;
 
 import androidx.appcompat.app.AppCompatActivity;
+import androidx.core.graphics.Insets;
+import androidx.core.view.ViewCompat;
 import androidx.core.view.WindowCompat;
+import androidx.core.view.WindowInsetsCompat;
 
 // Pantalla de registro de usuario: formulario de datos y enlace de vuelta al login.
 public class Registro extends AppCompatActivity {
@@ -22,6 +25,13 @@ public class Registro extends AppCompatActivity {
         // Dibuja el contenido detrás de la barra de estado y la de navegación.
         WindowCompat.enableEdgeToEdge(getWindow());
         setContentView(R.layout.activity_registro);
+
+        // Suma un padding del tamaño de las barras del sistema para que no tapen el formulario.
+        ViewCompat.setOnApplyWindowInsetsListener(findViewById(R.id.main), (v, insets) -> {
+            Insets barras = insets.getInsets(WindowInsetsCompat.Type.systemBars());
+            v.setPadding(barras.left, barras.top, barras.right, barras.bottom);
+            return insets;
+        });
 
         // Conecta las variables con las vistas del layout por su id.
         btnRegistrar = findViewById(R.id.btnRegistrar);
