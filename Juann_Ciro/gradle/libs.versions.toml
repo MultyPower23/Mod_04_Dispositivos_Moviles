@@ -10,6 +10,7 @@ lottie = "6.6.9"
 material = "1.14.0"
 activity = "1.13.0"
 constraintlayout = "2.2.2"
+activityKtx = "1.13.0"
 
 # libraries une el grupo y el nombre de cada librería con su versión a través de version.ref.
 [libraries]
@@ -28,6 +29,7 @@ material = { group = "com.google.android.material", name = "material", version.r
 activity = { group = "androidx.activity", name = "activity", version.ref = "activity" }
 # ConstraintLayout es el layout que trae la plantilla de Android Studio por defecto.
 constraintlayout = { group = "androidx.constraintlayout", name = "constraintlayout", version.ref = "constraintlayout" }
+activity-ktx = { group = "androidx.activity", name = "activity-ktx", version.ref = "activityKtx" }
 
 # plugins declara los plugins de Gradle; agp es el Android Gradle Plugin, el que sabe compilar apps Android.
 [plugins]
