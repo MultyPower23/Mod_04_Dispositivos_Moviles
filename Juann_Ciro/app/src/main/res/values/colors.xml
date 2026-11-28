@@ -7,4 +7,24 @@
 
     <color name="verde_esmeralda">#17916C</color>
     <color name="azul_cielo">#66BDBD</color>
+
+    <!-- Casillas -->
+    <color name="casilla_fondo">#1AFFFFFF</color>
+    <color name="casilla_fondo_solido">#FF1B2A41</color>
+    <color name="casilla_borde">#66D4AF37</color>
+    <color name="casilla_borde_focus">#FFD4AF37</color>
+
+    <!-- Títulos -->
+    <color name="titulo_dorado">#FFD4AF37</color>
+    <color name="titulo_dorado_brillante">#FFE6C35C</color>
+
+    <!-- Textos -->
+    <color name="texto_input">#FFFFFFFF</color>
+    <color name="texto_etiqueta">#FFE0E6ED</color>
+    <color name="texto_hint">#99FFFFFF</color>
+    <color name="texto_error">#FFFF6B6B</color>
+
+    <!-- Botón -->
+    <color name="boton_fondo">#FFD4AF37</color>
+    <color name="boton_texto">#FF0D1B2A</color>
 </resources>
