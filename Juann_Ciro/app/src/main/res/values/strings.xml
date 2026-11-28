@@ -1,13 +1,13 @@
 <!-- Textos de la app; se usan con @string/nombre en XML o R.string.nombre en código. -->
 <!-- Tenerlos aquí permite cambiar o traducir un texto sin tocar los layouts. -->
 <resources>
-
     <!-- Pantalla de carga -->
     <!-- app_name es el nombre que aparece debajo del ícono de la app. -->
     <string name="app_name">Juann_Ciro</string>
     <string name="nombre_app">Juan Esteban Ciro</string>
     <string name="version">Versión 1.0</string>
     <string name="dev">Desarrollado por Ciro</string>
+
     <!-- Descripción del logo para los lectores de pantalla. -->
     <string name="sello_personal">Sello personal</string>
 
@@ -33,5 +33,4 @@
     <string name="ingrese_contraseña">Ingrese su contraseña</string>
     <string name="registrar">Registrar</string>
     <string name="ir_login">Ir al Login</string>
-
 </resources>

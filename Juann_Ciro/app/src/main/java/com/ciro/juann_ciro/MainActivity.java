@@ -24,8 +24,10 @@ public class MainActivity extends AppCompatActivity {
     @Override
     protected void onCreate(Bundle savedInstanceState) {
         super.onCreate(savedInstanceState);
+
         // Hace que el contenido se dibuje detrás de la barra de estado y la de navegación.
         EdgeToEdge.enable(this);
+
         // Conecta esta Activity con su diseño XML; R.layout es la clase generada con los recursos.
         setContentView(R.layout.activity_main);
 

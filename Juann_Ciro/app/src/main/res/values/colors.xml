@@ -1,7 +1,6 @@
 <!-- Colores reutilizables en formato #AARRGGBB; se usan con @color/nombre. -->
 <!-- AA es la transparencia: FF es opaco y valores más bajos dejan ver el fondo. -->
 <resources>
-
     <!-- Casillas -->
     <color name="casilla_fondo">#B30D1B2A</color>
     <color name="casilla_fondo_solido">#FF1B2A41</color>
@@ -25,5 +24,4 @@
 
     <!-- Fondo base; se ve mientras carga la imagen de cada pantalla. -->
     <color name="fondo_base">#FF0D1B2A</color>
-
 </resources>

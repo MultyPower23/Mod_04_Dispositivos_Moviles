@@ -22,6 +22,7 @@ public class Registro extends AppCompatActivity {
     @Override
     protected void onCreate(Bundle savedInstanceState) {
         super.onCreate(savedInstanceState);
+
         // Dibuja el contenido detrás de la barra de estado y la de navegación.
         WindowCompat.enableEdgeToEdge(getWindow());
         setContentView(R.layout.activity_registro);

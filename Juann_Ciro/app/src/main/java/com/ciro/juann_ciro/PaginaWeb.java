@@ -23,6 +23,7 @@ public class PaginaWeb extends AppCompatActivity {
     @Override
     protected void onCreate(Bundle savedInstanceState) {
         super.onCreate(savedInstanceState);
+
         // Dibuja el contenido detrás de la barra de estado y la de navegación.
         EdgeToEdge.enable(this);
         setContentView(R.layout.activity_pagina_web);
@@ -43,6 +44,7 @@ public class PaginaWeb extends AppCompatActivity {
         webSettings.setDomStorageEnabled(true);
 
         wvPagina.loadUrl("https://github.com/MultyPower23/Tecnica");
+
         // WebViewClient hace que los enlaces se abran dentro de la app y no en el navegador.
         wvPagina.setWebViewClient(new WebViewClient());
     }

@@ -1,5 +1,6 @@
 <resources>
-    <!--  values-night se aplica cuando el celular está en modo oscuro; repite el tema base para que se vea igual en ambos modos.  -->
+
+    <!-- values-night se aplica cuando el celular está en modo oscuro; repite el tema base para que se vea igual en ambos modos. -->
     <style name="Base.Theme.Juann_Ciro" parent="Theme.Material3.Dark.NoActionBar">
         <item name="colorPrimary">@color/titulo_dorado</item>
         <item name="colorOnPrimary">@color/boton_texto</item>
@@ -7,4 +8,5 @@
         <item name="textInputStyle">@style/Casilla</item>
         <item name="materialButtonStyle">@style/Boton</item>
     </style>
+
 </resources>
