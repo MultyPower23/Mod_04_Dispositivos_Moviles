@@ -1,6 +1,5 @@
 <?xml version="1.0" encoding="utf-8"?>
-<manifest xmlns:android="http://schemas.android.com/apk/res/android"
-    xmlns:tools="http://schemas.android.com/tools">
+<manifest xmlns:android="http://schemas.android.com/apk/res/android" xmlns:tools="http://schemas.android.com/tools">
 
     <uses-permission android:name="android.permission.INTERNET" />
 
@@ -13,27 +12,27 @@
         android:roundIcon="@mipmap/ic_launcher_round"
         android:supportsRtl="true"
         android:theme="@style/Theme.Juann_Ciro">
-        <activity
-            android:name=".PaginaWeb"
-            android:exported="false" />
+
+        <activity android:name=".PaginaWeb" android:exported="false" />
+
         <!-- MAIN y LAUNCHER hacen que Precarga sea la primera pantalla al tocar el ícono. -->
         <!-- exported="true" permite que el sistema abra esta pantalla desde fuera de la app, como el menú del celular. -->
-        <activity
-            android:name=".Precarga"
-            android:exported="true">
+        <activity android:name=".Precarga" android:exported="true">
+
             <intent-filter>
                 <action android:name="android.intent.action.MAIN" />
-
                 <category android:name="android.intent.category.LAUNCHER" />
             </intent-filter>
+
         </activity>
-        <activity
-            android:name=".MainActivity"
-            android:exported="false"></activity>
+
+        <activity android:name=".MainActivity" android:exported="false" />
+
         <activity
             android:name=".Registro"
             android:exported="false"
             android:windowSoftInputMode="adjustResize" />
+
     </application>
 
 </manifest>

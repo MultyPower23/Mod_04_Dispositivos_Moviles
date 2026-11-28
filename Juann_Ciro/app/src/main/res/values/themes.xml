@@ -1,18 +1,22 @@
 <resources>
-    <!--  Tema base de la app; hereda de Material 3 en modo oscuro fijo porque todos los fondos son oscuros.  -->
-    <!--  NoActionBar quita la barra superior que Android pone por defecto.  -->
+
+    <!-- Tema base de la app; hereda de Material 3 en modo oscuro fijo porque todos los fondos son oscuros. -->
+    <!-- NoActionBar quita la barra superior que Android pone por defecto. -->
     <style name="Base.Theme.Juann_Ciro" parent="Theme.Material3.Dark.NoActionBar">
-        <!--  colorPrimary pinta cursor, etiqueta flotante y foco de los componentes Material.  -->
+        <!-- colorPrimary pinta cursor, etiqueta flotante y foco de los componentes Material. -->
         <item name="colorPrimary">@color/titulo_dorado</item>
         <item name="colorOnPrimary">@color/boton_texto</item>
         <item name="android:windowBackground">@color/fondo_base</item>
-        <!--  Estilos por defecto: toda casilla y botón nuevo toma este aspecto sin configurarlo.  -->
+
+        <!-- Estilos por defecto: toda casilla y botón nuevo toma este aspecto sin configurarlo. -->
         <item name="textInputStyle">@style/Casilla</item>
         <item name="materialButtonStyle">@style/Boton</item>
     </style>
-    <!--  Tema que usa el manifiesto; se apoya en el tema base.  -->
+
+    <!-- Tema que usa el manifiesto; se apoya en el tema base. -->
     <style name="Theme.Juann_Ciro" parent="Base.Theme.Juann_Ciro" />
-    <!--  Casilla de texto con borde redondeado y fondo oscuro translúcido.  -->
+
+    <!-- Casilla de texto con borde redondeado y fondo oscuro translúcido. -->
     <style name="Casilla" parent="Widget.Material3.TextInputLayout.OutlinedBox">
         <item name="boxBackgroundColor">@color/casilla_fondo</item>
         <item name="boxStrokeColor">@color/casilla_borde_estado</item>
@@ -22,25 +26,29 @@
         <item name="boxCornerRadiusTopEnd">12dp</item>
         <item name="boxCornerRadiusBottomStart">12dp</item>
         <item name="boxCornerRadiusBottomEnd">12dp</item>
-        <!--  hintTextColor es la etiqueta cuando flota arriba; textColorHint es el hint con la casilla vacía.  -->
+
+        <!-- hintTextColor es la etiqueta cuando flota arriba; textColorHint es el hint con la casilla vacía. -->
         <item name="hintTextColor">@color/titulo_dorado</item>
         <item name="android:textColorHint">@color/texto_hint</item>
         <item name="endIconTint">@color/texto_etiqueta</item>
     </style>
-    <!--  Botón principal: dorado con texto azul marino.  -->
+
+    <!-- Botón principal: dorado con texto azul marino. -->
     <style name="Boton" parent="Widget.Material3.Button">
         <item name="backgroundTint">@color/boton_fondo</item>
         <item name="android:textColor">@color/boton_texto</item>
         <item name="android:textSize">16sp</item>
         <item name="android:textStyle">bold</item>
     </style>
-    <!--  Botón secundario: solo borde dorado, para no competir con el principal.  -->
+
+    <!-- Botón secundario: solo borde dorado, para no competir con el principal. -->
     <style name="BotonBorde" parent="Widget.Material3.Button.OutlinedButton">
         <item name="strokeColor">@color/titulo_dorado</item>
         <item name="android:textColor">@color/titulo_dorado_brillante</item>
         <item name="android:textSize">16sp</item>
     </style>
-    <!--  Título de sección en dorado brillante.  -->
+
+    <!-- Título de sección en dorado brillante. -->
     <style name="Titulo">
         <item name="android:textColor">@color/titulo_dorado_brillante</item>
         <item name="android:textSize">22sp</item>
@@ -48,7 +56,8 @@
         <item name="android:shadowColor">@color/sombra_texto</item>
         <item name="android:shadowRadius">6</item>
     </style>
-    <!--  Texto que va directo sobre la imagen de fondo; la sombra lo separa de las zonas claras.  -->
+
+    <!-- Texto que va directo sobre la imagen de fondo; la sombra lo separa de las zonas claras. -->
     <style name="TextoSobreFondo">
         <item name="android:textColor">@color/texto_etiqueta</item>
         <item name="android:shadowColor">@color/sombra_texto</item>
@@ -56,4 +65,14 @@
         <item name="android:shadowDy">1</item>
         <item name="android:shadowRadius">6</item>
     </style>
+
+    <!-- Texto tocable que lleva a otra pantalla; mismo aspecto en login y registro. -->
+    <style name="Enlace">
+        <item name="android:textColor">@color/titulo_dorado_brillante</item>
+        <item name="android:textSize">18sp</item>
+        <item name="android:textStyle">bold</item>
+        <item name="android:shadowColor">@color/sombra_texto</item>
+        <item name="android:shadowRadius">6</item>
+    </style>
+
 </resources>

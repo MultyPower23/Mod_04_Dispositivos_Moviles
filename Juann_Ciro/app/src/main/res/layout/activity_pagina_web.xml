@@ -6,6 +6,7 @@
     android:layout_height="match_parent"
     tools:context=".PaginaWeb">
 
+    <!-- WebView es un navegador dentro de la app; carga la página que se le indique desde el código. -->
     <WebView
         android:id="@+id/wvPagina"
         android:layout_width="match_parent"

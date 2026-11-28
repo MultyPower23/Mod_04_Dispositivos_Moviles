@@ -1,26 +1,27 @@
-<!--  Colores reutilizables en formato #AARRGGBB; se usan con @color/nombre.  -->
+<!-- Colores reutilizables en formato #AARRGGBB; se usan con @color/nombre. -->
+<!-- AA es la transparencia: FF es opaco y valores más bajos dejan ver el fondo. -->
 <resources>
-    <color name="black">#FF000000</color>
-    <color name="white">#FFFFFFFF</color>
-    <color name="verde_esmeralda">#17916C</color>
-    <color name="azul_cielo">#66BDBD</color>
-    <!--  Casillas  -->
+    <!-- Casillas -->
     <color name="casilla_fondo">#B30D1B2A</color>
     <color name="casilla_fondo_solido">#FF1B2A41</color>
     <color name="casilla_borde">#66D4AF37</color>
     <color name="casilla_borde_focus">#FFD4AF37</color>
-    <!--  Títulos  -->
+
+    <!-- Títulos -->
     <color name="titulo_dorado">#FFD4AF37</color>
     <color name="titulo_dorado_brillante">#FFE6C35C</color>
-    <!--  Textos  -->
+
+    <!-- Textos -->
     <color name="texto_input">#FFFFFFFF</color>
     <color name="texto_etiqueta">#FFE0E6ED</color>
     <color name="texto_hint">#A6FFFFFF</color>
     <color name="texto_error">#FFFF6B6B</color>
     <color name="sombra_texto">#CC000000</color>
-    <!--  Botón  -->
+
+    <!-- Botón -->
     <color name="boton_fondo">#FFD4AF37</color>
     <color name="boton_texto">#FF0D1B2A</color>
-    <!--  Fondo base; se ve mientras carga la imagen de cada pantalla.  -->
+
+    <!-- Fondo base; se ve mientras carga la imagen de cada pantalla. -->
     <color name="fondo_base">#FF0D1B2A</color>
 </resources>

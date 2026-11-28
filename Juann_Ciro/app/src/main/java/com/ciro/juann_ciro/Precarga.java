@@ -20,8 +20,10 @@ public class Precarga extends AppCompatActivity {
     protected void onCreate(Bundle savedInstanceState) {
         // super llama al onCreate original para que Android prepare la pantalla antes del código propio.
         super.onCreate(savedInstanceState);
+
         // Dibuja el contenido detrás de la barra de estado y la de navegación, ocupando toda la pantalla.
         EdgeToEdge.enable(this);
+
         // Conecta esta clase con su diseño; R.layout.activity_precarga es el XML de res/layout.
         setContentView(R.layout.activity_precarga);
 
@@ -34,6 +36,7 @@ public class Precarga extends AppCompatActivity {
                 // Un Intent indica a qué Activity se quiere ir; startActivity la abre.
                 // Precarga.this es la pantalla actual, porque dentro del Runnable this sería el Runnable.
                 startActivity(new Intent(Precarga.this, MainActivity.class));
+
                 // finish cierra el splash para que el botón atrás no regrese a él.
                 finish();
             }
