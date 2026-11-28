@@ -1,3 +1,5 @@
+<!--  ScrollView deja desplazar el formulario cuando el teclado tapa la parte de abajo.  -->
+<!--  Solo admite un hijo directo, por eso todo va dentro de un LinearLayoutCompat.  -->
 <ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
     xmlns:app="http://schemas.android.com/apk/res-auto"
     xmlns:tools="http://schemas.android.com/tools"
@@ -7,6 +9,7 @@
     android:background="@drawable/fondo_registro"
     tools:context=".Registro">
 
+    <!--  orientation="vertical" apila las vistas una debajo de otra, en el orden en que están escritas.  -->
     <androidx.appcompat.widget.LinearLayoutCompat
         android:layout_width="match_parent"
         android:layout_height="wrap_content"
@@ -14,17 +17,15 @@
         android:orientation="vertical"
         android:padding="15dp">
 
+        <!--  Usa el mismo estilo Titulo del login para que ambas pantallas se vean como pareja.  -->
         <TextView
             android:layout_width="match_parent"
             android:layout_height="wrap_content"
             android:gravity="center"
-            android:shadowColor="@color/sombra_texto"
-            android:shadowRadius="6"
             android:text="@string/titulo_registro"
-            android:textColor="@color/titulo_dorado_brillante"
-            android:textSize="18sp"
-            android:textStyle="bold" />
+            style="@style/Titulo" />
 
+        <!--  loop="false" hace que la animación se reproduzca una sola vez al abrir la pantalla.  -->
         <com.airbnb.lottie.LottieAnimationView
             android:layout_width="250dp"
             android:layout_height="250dp"
@@ -32,6 +33,7 @@
             app:lottie_autoPlay="true"
             app:lottie_fileName="jarvis.json"
             app:lottie_loop="false" />
+
         <!--  bg_panel le da esquinas redondeadas y borde dorado tenue al bloque del formulario.  -->
         <androidx.appcompat.widget.LinearLayoutCompat
             android:layout_width="match_parent"
@@ -40,7 +42,7 @@
             android:background="@drawable/bg_panel"
             android:orientation="vertical"
             android:padding="15dp">
-            <!--  Aquí van los campos del formulario  -->
+
             <TextView
                 android:layout_width="match_parent"
                 android:layout_height="wrap_content"
@@ -50,6 +52,8 @@
                 android:textSize="17sp"
                 android:textStyle="bold" />
 
+            <!--  Cada campo es una pareja: la etiqueta arriba y la casilla debajo.  -->
+            <!--  TextInputLayout envuelve un solo EditText; la etiqueta va afuera, como vista hermana.  -->
             <TextView
                 android:layout_width="match_parent"
                 android:layout_height="wrap_content"
@@ -73,7 +77,7 @@
             </com.google.android.material.textfield.TextInputLayout>
 
             <TextView
-                android:layout_width="wrap_content"
+                android:layout_width="match_parent"
                 android:layout_height="wrap_content"
                 android:layout_marginTop="15dp"
                 android:text="@string/apellido"
@@ -95,7 +99,7 @@
             </com.google.android.material.textfield.TextInputLayout>
 
             <TextView
-                android:layout_width="wrap_content"
+                android:layout_width="match_parent"
                 android:layout_height="wrap_content"
                 android:layout_marginTop="15dp"
                 android:text="@string/correo"
@@ -103,6 +107,7 @@
                 android:textSize="16sp"
                 android:textStyle="bold" />
 
+            <!--  textEmailAddress abre el teclado con @ y punto a la mano.  -->
             <com.google.android.material.textfield.TextInputLayout
                 android:layout_width="match_parent"
                 android:layout_height="wrap_content"
@@ -117,7 +122,7 @@
             </com.google.android.material.textfield.TextInputLayout>
 
             <TextView
-                android:layout_width="wrap_content"
+                android:layout_width="match_parent"
                 android:layout_height="wrap_content"
                 android:layout_marginTop="15dp"
                 android:text="@string/contraseña"
@@ -125,10 +130,12 @@
                 android:textSize="16sp"
                 android:textStyle="bold" />
 
+            <!--  passwordToggleEnabled agrega el ícono de ojo para mostrar u ocultar la contraseña.  -->
             <com.google.android.material.textfield.TextInputLayout
                 android:layout_width="match_parent"
                 android:layout_height="wrap_content"
-                android:layout_marginTop="15dp">
+                android:layout_marginTop="15dp"
+                app:passwordToggleEnabled="true">
 
                 <EditText
                     android:layout_width="match_parent"
@@ -140,24 +147,23 @@
 
         </androidx.appcompat.widget.LinearLayoutCompat>
 
+        <!--  Sin style, el botón toma el estilo Boton del tema, igual que Ingresar en el login.  -->
         <Button
             android:id="@+id/btnRegistrar"
-            android:layout_width="200dp"
+            android:layout_width="match_parent"
             android:layout_height="50dp"
-            android:layout_marginTop="10dp"
-            android:text="@string/registrar"
-            android:layout_gravity="center" />
+            android:layout_marginTop="15dp"
+            android:text="@string/registrar" />
 
+        <!--  Enlace de vuelta al login; comparte el estilo Enlace con el de registrarse.  -->
         <TextView
             android:id="@+id/tvIrLogin"
             android:layout_width="match_parent"
             android:layout_height="wrap_content"
-            android:text="@string/ir_login"
-            android:textStyle="bold"
-            android:textSize="16sp"
+            android:layout_marginTop="15dp"
             android:gravity="center"
-            android:layout_marginTop="10dp"
-            android:textColor="@color/white" />
+            android:text="@string/ir_login"
+            style="@style/Enlace" />
 
     </androidx.appcompat.widget.LinearLayoutCompat>
 </ScrollView>

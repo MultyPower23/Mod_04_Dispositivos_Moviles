@@ -25,9 +25,8 @@ public class MainActivity extends AppCompatActivity {
         EdgeToEdge.enable(this);
         // Conecta esta Activity con su diseño XML; R.layout es la clase generada con los recursos.
         setContentView(R.layout.activity_main);
-        // Agrega un padding igual al tamaño de las barras del sistema para que no tapen el contenido.
-        // R.id.main es el id que tiene la vista raíz en el XML.
 
+        // Conecta las variables con los botones del layout por su id.
         btnWeb = findViewById(R.id.btnWeb);
         btnIngresar = findViewById(R.id.btnIngresar);
 

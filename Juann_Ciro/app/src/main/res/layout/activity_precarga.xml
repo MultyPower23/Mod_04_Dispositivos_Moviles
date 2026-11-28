@@ -14,9 +14,11 @@
     tools:context=".Precarga">
     <!--  src es la imagen que muestra el ImageView.  -->
     <!--  dp es una unidad independiente de la densidad de pantalla; mide igual en cualquier celular.  -->
+    <!--  contentDescription es lo que lee el lector de pantalla en lugar de la imagen.  -->
     <ImageView
         android:layout_width="200dp"
         android:layout_height="200dp"
+        android:contentDescription="@string/sello_personal"
         android:src="@drawable/sello_shairo" />
     <!--  Vista de la librería Lottie; lottie_fileName busca el JSON dentro de la carpeta assets.  -->
     <!--  autoPlay inicia la animación sola y loop la repite sin parar.  -->

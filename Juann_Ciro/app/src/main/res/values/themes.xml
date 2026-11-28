@@ -56,4 +56,12 @@
         <item name="android:shadowDy">1</item>
         <item name="android:shadowRadius">6</item>
     </style>
+    <!--  Texto tocable que lleva a otra pantalla; mismo aspecto en login y registro.  -->
+    <style name="Enlace">
+        <item name="android:textColor">@color/titulo_dorado_brillante</item>
+        <item name="android:textSize">18sp</item>
+        <item name="android:textStyle">bold</item>
+        <item name="android:shadowColor">@color/sombra_texto</item>
+        <item name="android:shadowRadius">6</item>
+    </style>
 </resources>
